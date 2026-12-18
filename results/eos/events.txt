@@ -1,0 +1,7 @@
+2026-12-18T10:38:51Z docker compose run -T --rm --no-deps tools generate.sh
+2026-12-18T10:39:35Z отправлено 2000, docker kill cu-recheck-rsd33mpn-eos-streams-1
+2026-12-18T10:39:53Z docker start cu-recheck-rsd33mpn-eos-streams-1
+2026-12-18T10:40:56Z отправлено 6000, docker kill cu-recheck-rsd33mpn-eos-streams-1
+2026-12-18T10:41:15Z docker start cu-recheck-rsd33mpn-eos-streams-1
+2026-12-18T10:41:57Z генератор завершён
+2026-12-18T10:42:03Z lag = 0

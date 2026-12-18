@@ -1,0 +1,14 @@
+→ Проверяю топик transfers
+  Topic: transfers	TopicId: y6q8kNVbS7KtfGMtp54tpw	PartitionCount: 6	ReplicationFactor: 3	Configs: min.insync.replicas=2,cleanup.policy=delete,retention.ms=-1,retention.bytes=-1
+→ Отправляю набор со скоростью не выше 50 записей/с (около 179 с)
+Picked up JAVA_TOOL_OPTIONS: -XX:ActiveProcessorCount=2
+  отправлено 1000 из 8949
+  отправлено 2000 из 8949
+  отправлено 3000 из 8949
+  отправлено 4000 из 8949
+  отправлено 5000 из 8949
+  отправлено 6000 из 8949
+  отправлено 7000 из 8949
+  отправлено 8000 из 8949
+  отправлено 8949 из 8949
+✓ Готово за 183 с; в топике transfers записей: 8949
